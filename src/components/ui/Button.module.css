@@ -1,0 +1,61 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 50px;
+  font-family: var(--sans);
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Sizes */
+.sm { padding: 9px 20px; font-size: 0.82rem; }
+.md { padding: 13px 28px; font-size: 0.9rem; }
+.lg { padding: 16px 36px; font-size: 1rem; }
+
+/* Variants */
+.primary {
+  background: var(--green-main);
+  color: #fff;
+}
+.primary:hover {
+  background: var(--green-mid);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(43,175,126,0.32);
+}
+
+.outline {
+  background: transparent;
+  color: var(--green-dark);
+  border: 1.5px solid var(--green-main);
+}
+.outline:hover {
+  background: var(--green-main);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.ghost {
+  background: transparent;
+  color: rgba(255,255,255,0.85);
+  border: 1.5px solid rgba(255,255,255,0.3);
+}
+.ghost:hover {
+  border-color: var(--green-main);
+  color: var(--green-main);
+}
+
+.white {
+  background: #fff;
+  color: var(--green-dark);
+}
+.white:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.14);
+}

@@ -1,0 +1,316 @@
+.pageHero {
+  background: var(--green-dark);
+  padding: calc(var(--nav-height) + 4rem) 2.5rem 4.5rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.heroBg {
+  position: absolute; inset: 0;
+  opacity: 0.05;
+  background-image: radial-gradient(circle, #2BAF7E 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.heroContent { position: relative; z-index: 1; }
+
+.heroTag {
+  display: inline-block;
+  background: rgba(43,175,126,0.15);
+  color: var(--green-main);
+  padding: 6px 16px;
+  border-radius: 50px;
+  font-size: 0.74rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 500;
+  border: 1px solid rgba(43,175,126,0.25);
+  margin-bottom: 1.2rem;
+}
+
+.heroContent h1 {
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 5vw, 3.6rem);
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.15;
+}
+.heroContent h1 em { color: var(--green-main); font-style: italic; }
+
+.heroContent p {
+  color: rgba(255,255,255,0.6);
+  max-width: 520px;
+  margin: 0 auto;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+/* ── Services rows ── */
+.servicesSection { padding: 4rem 0; }
+
+.inner {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 2.5rem;
+}
+
+.serviceRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  padding: 3.5rem 0;
+  border-bottom: 1px solid var(--green-light);
+}
+.serviceRow:last-child { border-bottom: none; }
+
+.reverse { direction: rtl; }
+.reverse > * { direction: ltr; }
+
+.serviceIcon {
+  width: 68px; height: 68px;
+  background: var(--green-pale);
+  border-radius: 18px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.4rem;
+  border: 1px solid var(--green-light);
+  flex-shrink: 0;
+}
+.serviceIcon svg { width: 34px; height: 34px; }
+
+.serviceText h2 {
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-bottom: 0.8rem;
+}
+
+.serviceText p {
+  color: var(--warm-grey);
+  font-weight: 300;
+  line-height: 1.8;
+  margin-bottom: 1.2rem;
+}
+
+.servicePoints {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.servicePoints li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--warm-grey);
+  font-weight: 300;
+}
+.servicePoints li::before {
+  content: '';
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--green-main);
+  flex-shrink: 0;
+}
+
+.serviceVisual {
+  background: var(--green-pale);
+  border-radius: 22px;
+  border: 1px solid var(--green-light);
+  min-height: 240px;
+  display: flex; align-items: center; justify-content: center;
+  padding: 2.5rem;
+}
+
+.visualInner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.visualIcon {
+  width: 80px; height: 80px;
+  background: #fff;
+  border-radius: 22px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid var(--green-light);
+  box-shadow: var(--shadow-sm);
+}
+.visualIcon svg { width: 40px; height: 40px; }
+
+.visualLabel {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+.visualSub {
+  font-size: 0.75rem;
+  color: var(--green-main);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+/* ── Pricing ── */
+.pricingSection {
+  background: var(--green-dark);
+  padding: 5.5rem 2.5rem;
+}
+.pricingInner {
+  max-width: 1160px;
+  margin: 0 auto;
+}
+
+.sectionTag {
+  font-size: 0.74rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--green-main);
+  font-weight: 500;
+  margin-bottom: 0.6rem;
+}
+.sectionHeading {
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 3.5vw, 2.7rem);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.18;
+  margin-bottom: 0.8rem;
+}
+.sectionHeading em { font-style: italic; color: var(--green-main); }
+.sectionSub {
+  color: rgba(255,255,255,0.5);
+  font-size: 0.97rem;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.pricingGrid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.planCard {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 22px;
+  padding: 2.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color 0.25s, background 0.25s;
+}
+.planCard:not(.featured):hover {
+  border-color: rgba(43,175,126,0.3);
+  background: rgba(255,255,255,0.08);
+}
+.planCard.featured {
+  background: var(--green-main);
+  border-color: var(--green-main);
+}
+
+.planLabel {
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--green-main);
+  font-weight: 500;
+}
+.featured .planLabel { color: rgba(255,255,255,0.8); }
+
+.planCard h3 {
+  font-family: var(--serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 0.1rem;
+}
+
+.planPrice {
+  font-family: var(--serif);
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0.5rem 0 0.3rem;
+  line-height: 1;
+}
+.planPrice span { font-size: 1rem; font-weight: 400; opacity: 0.65; }
+
+.planDesc {
+  font-size: 0.83rem;
+  color: rgba(255,255,255,0.55);
+  font-weight: 300;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+.featured .planDesc { color: rgba(255,255,255,0.75); }
+
+.planFeatures {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 1.6rem;
+  flex: 1;
+}
+.planFeatures li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: rgba(255,255,255,0.7);
+  font-weight: 300;
+}
+.planFeatures li::before {
+  content: '✓';
+  color: var(--green-main);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.featured .planFeatures li::before { color: rgba(255,255,255,0.9); }
+
+.pricingNote {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.3);
+  font-weight: 300;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.7;
+}
+
+/* ── CTA ── */
+.ctaBanner {
+  background: linear-gradient(135deg, var(--green-main) 0%, var(--green-mid) 100%);
+  padding: 5rem 2.5rem;
+  text-align: center;
+}
+.ctaBanner h2 {
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.ctaBanner p {
+  color: rgba(255,255,255,0.78);
+  margin-bottom: 2rem;
+  font-weight: 300;
+  font-size: 1.05rem;
+}
+
+@media (max-width: 960px) {
+  .serviceRow { grid-template-columns: 1fr; gap: 2rem; }
+  .reverse { direction: ltr; }
+  .pricingGrid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
+}
